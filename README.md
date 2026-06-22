@@ -56,4 +56,4 @@ The Jupyter Notebook (`main.ipynb`) is structured into 5 professional phases:
 
 1. Clone this repository:
    ```bash
-   git clone [https://github.com/AbdulHadi640/Principal-Component-Analysis.git](https://github.com/AbdulHadi640/Principal-Component-Analysis.git)
+   git clone [https://github.com/AbdulHadi640/PCA.git](https://github.com/AbdulHadi640/PCA.git)
